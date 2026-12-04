@@ -1,0 +1,4 @@
+Pab is an LSPosed module that hides selected views in an app, together with
+the frames around them. Rules are made on screen in capture mode and edited
+in the settings app. It is a frame remover, not an ad blocker. Android 10
+or later. Apache-2.0.
