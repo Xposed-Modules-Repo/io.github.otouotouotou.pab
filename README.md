@@ -1,3 +1,5 @@
+[English](#pab) | [日本語](#pab-1)
+
 # Pab
 
 Peek a boo
