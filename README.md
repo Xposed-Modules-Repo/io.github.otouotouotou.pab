@@ -20,6 +20,8 @@ comes from uBlock Origin's Element Picker. The code is an
 original implementation.
 Kotlin + Modern Xposed API (libxposed) 102.
 
+XDA thread: https://xdaforums.com/t/module-lsposed-pab-hide-the-frames-you-choose.4810865/
+
 ## Requirements
 
 - LSPosed framework with API 102 support
@@ -113,6 +115,8 @@ Pab が「広告かどうか」を判断しません。
 開発発想元は 2 つです。View を枠ごと消すのは MinMinGuard、
 画面上で要素を選ぶのは uBlock Origin の要素ピッカーです。
 コードは自前実装です。Kotlin + Modern Xposed API (libxposed) 102。
+
+XDA スレッド: https://xdaforums.com/t/module-lsposed-pab-hide-the-frames-you-choose.4810865/
 
 ## 前提
 
